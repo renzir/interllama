@@ -1,0 +1,4 @@
+data/
+sandbox/
+node_modules/
+*.log

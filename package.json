@@ -1,0 +1,15 @@
+{
+  "name": "gateway",
+  "version": "0.1.0",
+  "description": "Gateway de sesiones persistentes y agentes en segundo plano sobre llama.cpp. Sin dependencias externas: usa Node.js >= 23.6 con TypeScript nativo y node:sqlite.",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "mock": "node mock/model.ts",
+    "test": "node --test test/*.test.ts",
+    "check-model": "node test/toolcall-check.ts"
+  }
+}
